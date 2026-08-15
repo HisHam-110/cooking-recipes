@@ -1,0 +1,132 @@
+.newsletter-section {
+  margin-top: 60px;
+  margin-bottom: 80px;
+}
+
+.newsletter-card {
+  background-color: var(--color-newsletter-bg);
+  border-radius: var(--card-radius-lg);
+  padding: 80px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter-card::before {
+  content: '🥗';
+  position: absolute;
+  bottom: -20px;
+  left: 20px;
+  font-size: 8rem;
+  opacity: 0.85;
+  pointer-events: none;
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.08));
+}
+
+.newsletter-card::after {
+  content: '🥑';
+  position: absolute;
+  bottom: -15px;
+  right: 25px;
+  font-size: 7.5rem;
+  opacity: 0.85;
+  pointer-events: none;
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.08));
+}
+
+.newsletter-content {
+  max-width: 620px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.newsletter-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--color-black);
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+
+.newsletter-desc {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: 36px;
+}
+
+.newsletter-form {
+  display: flex;
+  background-color: var(--color-white);
+  padding: 8px;
+  border-radius: var(--card-radius-md);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  max-width: 500px;
+  margin: 0 auto;
+  gap: 8px;
+}
+
+.newsletter-input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  padding: 12px 18px;
+  font-size: 0.95rem;
+  color: var(--color-black);
+  background: transparent;
+}
+
+.newsletter-input::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.newsletter-btn {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  padding: 14px 28px;
+  border-radius: var(--button-radius);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+  white-space: nowrap;
+}
+
+.newsletter-btn:hover {
+  background-color: #2c2c2c;
+}
+
+.newsletter-success {
+  margin-top: 16px;
+  color: #2D6B50;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .newsletter-card {
+    padding: 60px 20px;
+  }
+  .newsletter-title {
+    font-size: 2.2rem;
+  }
+  .newsletter-form {
+    flex-direction: column;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+  }
+  .newsletter-input {
+    background-color: var(--color-white);
+    border-radius: var(--card-radius-sm);
+    padding: 14px 18px;
+    box-shadow: var(--shadow-subtle);
+  }
+  .newsletter-btn {
+    width: 100%;
+    padding: 14px;
+  }
+  .newsletter-card::before, .newsletter-card::after {
+    display: none;
+  }
+}

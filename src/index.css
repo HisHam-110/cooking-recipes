@@ -1,0 +1,12 @@
+@import './styles/variables.css';
+@import './styles/global.css';
+@import './styles/navbar.css';
+@import './styles/footer.css';
+@import './styles/hero.css';
+@import './styles/categories.css';
+@import './styles/recipe-card.css';
+@import './styles/chef-promo.css';
+@import './styles/instagram.css';
+@import './styles/newsletter.css';
+@import './styles/ad-banner.css';
+@import './styles/pages.css';
